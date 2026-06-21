@@ -3,6 +3,7 @@ using FootLckerWebAPI.Data;
 
 namespace FootLckerWebAPI.Repositories
 {
+    //Repository implementation for generic CRUD operations
     public class Repository<TEntity> : IRepository<TEntity> where TEntity : class
     {
         private readonly ApplicationDbContext _context;
